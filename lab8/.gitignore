@@ -1,0 +1,9 @@
+cfg.php
+admin/cfg_admin.php
+vendor/composer/
+vendor/ezyang/
+vendor/autoload.php
+cfg_mail.php
+cfg_auth.php
+admin/cfg_admin.php
+vendor/
